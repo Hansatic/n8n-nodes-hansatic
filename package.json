@@ -1,0 +1,58 @@
+{
+  "name": "n8n-nodes-hansatic",
+  "version": "0.1.0",
+  "description": "n8n node for Hansatic load planning: turn order lines into a 3D truck, van, container or pallet loading plan with loading meters and pallet positions.",
+  "license": "MIT",
+  "homepage": "https://hansatic.com/en/docs",
+  "keywords": [
+    "n8n-community-node-package",
+    "load-planning",
+    "truck-loading",
+    "container-loading",
+    "pallet",
+    "ldm",
+    "logistics",
+    "freight"
+  ],
+  "author": {
+    "name": "Hansatic",
+    "email": "hello@hansatic.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hansatic/n8n-nodes-hansatic.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "build:watch": "tsc --watch",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease"
+  },
+  "files": [
+    "dist",
+    "!dist/tsconfig.tsbuildinfo"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/HansaticApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/Hansatic/Hansatic.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.5.5",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "release-it": "^21.1.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
