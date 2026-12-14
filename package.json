@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-hansatic",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for Hansatic load planning: turn order lines into a 3D truck, van, container or pallet loading plan with loading meters and pallet positions.",
   "license": "MIT",
   "homepage": "https://hansatic.com/en/docs",
